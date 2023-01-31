@@ -1,0 +1,1 @@
+This page will have some useful information about navigating the repository, how to get set your environment set up, among other things.
