@@ -1,1 +1,51 @@
 This page will have some useful information about navigating the repository, how to get set your environment set up, among other things.
+
+## onboarding videos
+
+This [youtube playlist](https://www.youtube.com/playlist?list=PLaBtWXB-9Vkbrt_sgag9dNTkuTrMqOEw2) contains a few videos that might give context to get you up and running (NOTE: watch them at 2x speed).
+
+## getting editor access to the birdclef-2023 project
+
+Ask @acmiyaguchi for access to the GCP project.
+
+## setting up a development VM
+
+You'll want to set up a VM for development.
+Here are a couple of reasons you might want to, even if your local machine is powerful:
+
+- You can dynamically configure the hardware: more cpu, more memory, more gpu's. This means your host machine doesn't need to be very powerful. 
+- Data is stored closer to compute. Copying the audio from object store and writing it back takes _much_ less time on a VM in the same data center.
+- The development environment is consistent. You can use one of the base deep learning images that looks almost exactly to any of the other machines.
+
+Set up a new machine (n2-standard-4 or n2-standard-8 recommended at the start).
+Add a label `app: dev`.
+Use `c2-deeplearning-pytorch-1-13-cu113-v20230126-debian-10` as the base image.
+Use a smaller boot disk (50-100 gb) and expand the disk capacity when needed.
+Configure the machine as a spot instance that shuts down after 8 hours.
+
+After provisioning the machine, you'll want to run the ansible to install dependencies (gh, sops, tfenv, etc).
+Then, auth into github using a new SSH key.
+**Use a secure password on the SSH key**!
+Everyone on the project will be able to SSH into your machine, so you want to ensure that your private key associated with your github cannot be used to push arbitrary code.
+Clone the project, and get started.
+
+I recommend using VSCode with the SSH extension, which will allow you to develop seamlessly with all the amenities you might expect locally.
+It also has nice port forwarding functionality -- this is super handy on Windows.
+
+```bash
+# alternatively, set --project birdclef-2023 on each gcloud command
+gcloud config set project birdclef-2023
+
+instance=acmiyaguchi-dev
+
+# start your instance
+gcloud compute instances start ${instance}
+
+# configure ssh in your ~/.ssh/config to use a simple host name
+gcloud compute config-ssh 
+
+# stop your instance when you're done
+gcloud compute instances stop ${instance}
+```
+ 
+
