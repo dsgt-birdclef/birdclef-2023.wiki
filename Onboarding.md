@@ -47,5 +47,8 @@ gcloud compute config-ssh
 # stop your instance when you're done
 gcloud compute instances stop ${instance}
 ```
- 
+
+## papers
+
+TODO: links to relevant papers to the project.
 
