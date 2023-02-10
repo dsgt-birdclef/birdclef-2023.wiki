@@ -51,5 +51,25 @@ gcloud compute instances stop ${instance}
 
 ## papers
 
-TODO: links to relevant papers to the project.
+To catch up on transformers and other sequential models, here are some papers to get you started. For those who are unfamiliar with sequential models I would start reading from top to bottom. Most of the following material is from the Deep Learning Class in OMSCS.
+
+# Sequential Modeling: Recurrent and Recursive Nets
+https://www.deeplearningbook.org/contents/rnn.html
+
+#LSTM Video (LSTM was created to help with the vanishing gradient problem)
+https://www.youtube.com/watch?v=8HyCNIVRbSU
+
+# Attention is All you need
+https://arxiv.org/pdf/1706.03762.pdf
+
+# The Illustrated Transformer
+http://jalammar.github.io/illustrated-transformer
+
+#Bert: Pre-training of Deep Bidirectional Transformers for Language Understanding
+https://arxiv.org/pdf/1810.04805.pdf
+
+#Language Models are Few-Shot Learners 
+https://arxiv.org/pdf/2005.14165.pdf
+
+TODO: provide links to Chat GPT
 
