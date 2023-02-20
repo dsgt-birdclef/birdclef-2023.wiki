@@ -1,5 +1,14 @@
 This page will have some useful information about navigating the repository, how to get set your environment set up, among other things.
 
+## onboarding checklist
+
+* Add member to DS@GT slack and ensure club dues are paid (send email to director of projects)
+* Add member to weekly meeting calendar event
+* Add member to GitHub org (need username)
+* Add member to GCP project (need relevant email address)
+* Provision GCP VM and configure IAM
+* Determine first contribution to get familiar with the project
+
 ## onboarding videos
 
 This [youtube playlist](https://www.youtube.com/playlist?list=PLaBtWXB-9Vkbrt_sgag9dNTkuTrMqOEw2) contains a few videos that might give context to get you up and running (NOTE: watch them at 2x speed).
