@@ -51,20 +51,29 @@ gcloud compute instances stop ${instance}
 
 ## papers
 
-To catch up on transformers and other sequential models, here are some papers to get you started. For those who are unfamiliar with sequential models I would start reading from top to bottom. Most of the following material is from the Deep Learning Class in OMSCS.
+For a brief overview of the competition and prior art, here are the recommended papers to read.
 
-- <b> Sequential Modeling: Recurrent and Recursive Nets: </b> https://www.deeplearningbook.org/contents/rnn.html
+- Overview of BirdCLEF 2022: Endangered bird species
+recognition in soundscape recordings
+    - https://ceur-ws.org/Vol-3180/paper-154.pdf
+- BirdNET: A deep learning solution for avian diversity monitoring
+    - https://www.sciencedirect.com/science/article/pii/S1574954121000273
+- Improving Bird Classification with Unsupervised Sound Separation
+    - https://arxiv.org/abs/2110.03209
 
-- <b> LSTM Video (LSTM was created to help with the vanishing gradient problem): </b> https://www.youtube.com/watch?v=8HyCNIVRbSU
+To catch up on transformers and other sequential models, here are some papers to get you started. 
+For those who are unfamiliar with sequential models I would start reading from top to bottom. 
+Most of the following material is from the Deep Learning Class in OMSCS.
 
-- <b> Attention is All you need: </b>
-https://arxiv.org/pdf/1706.03762.pdf
-
-- <b> The Illustrated Transformer: </b> http://jalammar.github.io/illustrated-transformer
-
-- <b> Bert: Pre-training of Deep Bidirectional Transformers for Language Understanding: </b> https://arxiv.org/pdf/1810.04805.pdf
-
-- <b> Language Models are Few-Shot Learners: </b> https://arxiv.org/pdf/2005.14165.pdf
-
-TODO: provide links to Chat GPT
-
+- Sequential Modeling: Recurrent and Recursive Nets
+  - https://www.deeplearningbook.org/contents/rnn.html
+- LSTM Video (LSTM was created to help with the vanishing gradient problem)
+  - https://www.youtube.com/watch?v=8HyCNIVRbSU
+- Attention is All you need
+  - https://arxiv.org/pdf/1706.03762.pdf
+- The Illustrated Transformer
+  - http://jalammar.github.io/illustrated-transformer
+- Bert: Pre-training of Deep Bidirectional Transformers for Language Understanding
+  - https://arxiv.org/pdf/1810.04805.pdf
+- Language Models are Few-Shot Learners
+  - https://arxiv.org/pdf/2005.14165.pdf
