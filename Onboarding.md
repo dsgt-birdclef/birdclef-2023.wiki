@@ -26,14 +26,11 @@ Here are a couple of reasons you might want to, even if your local machine is po
 - Data is stored closer to compute. Copying the audio from object store and writing it back takes _much_ less time on a VM in the same data center.
 - The development environment is consistent. You can use one of the base deep learning images that looks almost exactly to any of the other machines.
 
-Set up a new machine (n2-standard-4 or n2-standard-8 recommended at the start).
-Add a label `app: dev`.
-Use `c2-deeplearning-pytorch-1-13-cu113-v20230126-debian-10` as the base image.
-Use a smaller boot disk (~100 gb) and expand the disk capacity when needed.
-Configure the machine as a spot instance that shuts down after 8 hours.
-
-After provisioning the machine, you'll want to run the ansible to install dependencies (gh, sops, tfenv, etc).
+Ask @acmiyaguchi to configure a new machine for you.
+This effectively creates a new instance via terraform and installs packages/drivers via ansible.
 See [configuring a dev VM](https://github.com/dsgt-birdclef/birdclef-2023/tree/main/conf/ansible#configuring-a-dev-vm) for the ansible scripts to bootstrap the machine.
+You may want to add your user to the `docker` group.
+
 Then, auth into github using a new SSH key.
 **Use a secure password on the SSH key**!
 Everyone on the project will be able to SSH into your machine, so you want to ensure that your private key associated with your github cannot be used to push arbitrary code.
