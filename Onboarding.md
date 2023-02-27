@@ -83,3 +83,16 @@ Most of the following material is from the Deep Learning Class in OMSCS.
   - https://arxiv.org/pdf/1810.04805.pdf
 - Language Models are Few-Shot Learners
   - https://arxiv.org/pdf/2005.14165.pdf
+
+
+For more Hands-On Tutorials, PyTorch, and PyTorch Lightning provide great hands-on explanations and examples for Deep Learning and Sequential Models. These tutorials are useful for their examples of how these models work, and how to implement them.  
+
+- Deep Learning and Transformers:
+  - Pytorch Lightning: https://pytorch-lightning.readthedocs.io/en/latest/notebooks/course_UvA-DL/05-transformers-and-MH-attention.html
+    - This link is for Tutorial 5. The entire Tutorial Set (adapted from the course Lecture notes of a University of Amsterdam Deep Learning course) is very helpful for Deep Learning in general. 
+  - Pytorch:
+    - https://pytorch.org/tutorials/beginner/nlp/sequence_models_tutorial.html
+    - https://pytorch.org/tutorials/beginner/transformer_tutorial.html
+
+
+
