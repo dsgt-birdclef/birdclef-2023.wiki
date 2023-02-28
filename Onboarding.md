@@ -55,6 +55,19 @@ gcloud compute config-ssh
 gcloud compute instances stop ${instance}
 ```
 
+## Docker Setup
+
+Within a terminal of your VM, run:
+```
+sudo usermod -aG docker $USER
+```
+Then restart your VM instance and reconnect following the steps above. 
+
+Finally, authenticate against the artifacts repository within your VM:
+```
+gcloud auth configure-docker us-central1-docker.pkg.dev
+```
+
 ## papers
 
 For a brief overview of the competition and prior art, here are the recommended papers to read.
