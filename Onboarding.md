@@ -60,6 +60,7 @@ gcloud compute instances stop ${instance}
 Within a terminal of your VM, run:
 ```
 sudo usermod -aG docker $USER
+newgrp docker
 ```
 Then restart your VM instance and reconnect following the steps above. 
 
